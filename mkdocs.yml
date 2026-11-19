@@ -220,6 +220,12 @@ nav:
       - course06-creating_maps_bookmaps/relationship_tables/lc_advanced_reltable.md
       - course06-creating_maps_bookmaps/relationship_tables/lc_reltable_bestpractices.md
       - course06-creating_maps_bookmaps/relationship_tables/sa_reltable.md
+  - 内容复用基础:
+    - 内容复用简介:
+      - course07-reuse_basic/intro_to_reuse/index.md
+      - course07-reuse_basic/intro_to_reuse/lc_reasons_for_reuse.md
+      - course07-reuse_basic/intro_to_reuse/lc_reuse_analysis.md
+      - course07-reuse_basic/intro_to_reuse/lc_types_of_reuse.md
 
 
 markdown_extensions:
