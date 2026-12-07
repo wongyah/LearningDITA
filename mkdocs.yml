@@ -226,6 +226,13 @@ nav:
       - course07-reuse_basic/intro_to_reuse/lc_reasons_for_reuse.md
       - course07-reuse_basic/intro_to_reuse/lc_reuse_analysis.md
       - course07-reuse_basic/intro_to_reuse/lc_types_of_reuse.md
+    - 复用主题和导图:
+      - course07-reuse_basic/maps_and_topics/index.md
+      - course07-reuse_basic/maps_and_topics/lc_maps_and_reuse.md
+      - course07-reuse_basic/maps_and_topics/lc_topics_and_reuse.md
+      - course07-reuse_basic/maps_and_topics/lc_reusing_maps.md
+      - course07-reuse_basic/maps_and_topics/lc_creating_and_using_a_reusable_map.md
+      - course07-reuse_basic/maps_and_topics/sa_maps_and_topics.md
 
 
 markdown_extensions:
